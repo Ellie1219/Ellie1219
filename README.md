@@ -1,8 +1,10 @@
 # Ellie Feng
 
-Analyst based in Melbourne. I take messy operational data and turn it into a decision someone can act on: where a taxi driver should wait for the next fare, which customers a bank should call first, where a delivery fleet should buy fuel, and why a marketplace's deliveries run late.
+**Business and data analyst** focused on operational and commercial decisions: pricing, cost, logistics and customer targeting.
 
-I work across the whole flow, from cleaning and SQL, through modelling in Python and R, to dashboards in Tableau and Excel, and I end every project with a clear recommendation and the numbers behind it. Before analytics I worked in retail inventory and supply, so I think about how a recommendation lands with the people who have to carry it out.
+My projects cover the full analytical workflow: data modelling in SQL, statistical and machine-learning models in Python and R, and monitoring dashboards in Tableau and Excel. Each one ends with a quantified recommendation, the assumptions behind it, and its limits.
+
+Experience as a Digital Team Analyst at an insurance company and in retail inventory and supply operations shapes a practical focus: recommendations that operations teams can act on.
 
 ## Featured projects
 
