@@ -20,7 +20,3 @@ Experience as a Digital Team Analyst at an insurance company and in retail inven
 SQL (DuckDB) · Python (pandas, scikit-learn) · R / R Shiny · Excel · Tableau
 
 Dashboards are on [Tableau Public](https://public.tableau.com/app/profile/ellie1416).
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/ellie-feng-555731217)
