@@ -4,8 +4,6 @@
 
 My projects cover the full workflow: cleaning, modelling and testing data in SQL, statistical and machine-learning models in Python and R, and dashboards in Tableau, Excel and a web app that people come back to every week or month. Each one ends with a quantified result, the assumptions behind it, and its limits.
 
-An industry project with an insurance company's digital team, through Melbourne Business School's Analytics Lab, and work in retail inventory and supply operations shape a practical focus: recommendations that operations teams can act on.
-
 ## Featured projects
 
 | Project | Business question | Result |
